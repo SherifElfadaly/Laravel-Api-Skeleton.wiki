@@ -6,7 +6,7 @@
 ## Step 2
 ### Create Migrations
 
-    php artisan make:module:migration [module_name] [controller_name]
+    php artisan make:module:migration [module_name] [migration_name]
 ## Step 3
 ### Run the migrations
 
