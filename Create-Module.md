@@ -129,12 +129,12 @@ you can add your validation rules for the save method in that array
 ## Step 8
 ### Create Routes
 
-Now you have some basic rest operations (list, find, search, paginate, delete, first, findby, paginateby, save), and the controller need to be linked with routes.
+Now you have some basic rest operations (list, find, search, paginate, delete, restore, first, findby, paginateby, save, deleted), and the controller need to be linked with routes.
 
 First you should prefix your routes like this 
-    Route::group(['prefix' => 'api/v1/[name_of_module]']
+    Route::group(['prefix' => 'v1/[name_of_module]']
 For Ex the Acl module route perfix is
-    Route::group(['prefix' => 'api/v1/acl']
+    Route::group(['prefix' => 'v1/acl']
 Now add another prefix for every controller
     Route::group(['prefix' => [controller_prefix]], function() {
 For Ex the UsersController route perfix is
