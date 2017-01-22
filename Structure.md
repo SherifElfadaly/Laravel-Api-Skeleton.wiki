@@ -10,7 +10,6 @@ All modules share this structure, some modules may have additional folders.
       * Http
         * Controllers
           * [Controllers_files]
-        * Routes.php
       * ModelObservers
         * Observers for model events.
       * Providers
@@ -18,4 +17,7 @@ All modules share this structure, some modules may have additional folders.
         * RouteServicePrivder.php
       * Repositories
         * [Repositories_files]
+      * Routes
+        * api.php
+        * web.php
       * [Models_files]
