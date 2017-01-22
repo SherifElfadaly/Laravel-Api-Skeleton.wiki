@@ -149,6 +149,7 @@ Then add the default routes
 		Route::get('search/{query?}/{perPage?}/{sortBy?}/{desc?}', 'UsersController@search');
 		Route::get('paginate/{perPage?}/{sortBy?}/{desc?}', 'UsersController@paginate');
 		Route::get('delete/{id}', 'UsersController@delete');
+		Route::get('restore/{id}', 'UsersController@restore');
 
 		/**
 		 * Post requests.
@@ -157,6 +158,7 @@ Then add the default routes
 		Route::post('findby/{sortBy?}/{desc?}', 'UsersController@findby');
 		Route::post('paginateby/{perPage?}/{sortBy?}/{desc?}', 'UsersController@paginateby');
 		Route::post('save', 'UsersController@save');
+		Route::post('deleted/{perPage?}/{sortBy?}/{desc?}', 'UsersController@deleted');
 Replace the UsersController with your controller
 ## Step 9
 ### Creating permissions
