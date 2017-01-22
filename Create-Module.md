@@ -236,6 +236,18 @@ Ex: the users model permissions (replace the model with yours in the controller 
 	        	'created_at' => \DB::raw('NOW()'),
 	        	'updated_at' => \DB::raw('NOW()')
 	        	],
+	        	[
+	        	'name'       => 'restore',
+	        	'model'      => 'users',
+	        	'created_at' => \DB::raw('NOW()'),
+	        	'updated_at' => \DB::raw('NOW()')
+	        	],
+	        	[
+	        	'name'       => 'deleted',
+	        	'model'      => 'users',
+	        	'created_at' => \DB::raw('NOW()'),
+	        	'updated_at' => \DB::raw('NOW()')
+	        	]
         	      ]
                     );
 And if you want to assign these permissions to the admin group by default add this code
