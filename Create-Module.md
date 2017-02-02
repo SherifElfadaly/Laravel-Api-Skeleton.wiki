@@ -269,3 +269,5 @@ Some times you create rest api that doesn't require permission to access or does
 
     protected $skipPermissionCheck = [here goes the names of the apis that doesn't need permissions];
     protected $skipLoginCheck = [here goes the names of the apis that doesn't need login];
+## Finally
+### add the created module namespace to the getRepoNameSpace funtion in Core.php in Core module.
